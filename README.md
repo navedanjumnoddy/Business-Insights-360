@@ -12,19 +12,19 @@
 
 **[▶ View Live Report on Power BI Service](https://app.powerbi.com/view?r=eyJrIjoiNzkxNDNjOWItYzMyMC00NTlhLTg5ZDYtMTkwNTIzNzliY2IzIiwidCI6Ijg3NTIyNjVhLTMwYTctNDk0MS05YmFhLTQ3NmE3MzE4MGZlMSJ9)**
 
-> ℹ️ **Project Note:** This is a **personal portfolio project** built while completing the Codebasics Power BI course, using their fictional AtliQ Hardware case study. It is not a client engagement, and no real company, dataset, or proprietary information is involved. The goal was to practice enterprise-style, multi-department BI development end-to-end — from data modeling through DAX to performance tuning.
+> ℹ️ **Project Note:** This is a **personal portfolio project** built on a fictional AtliQ Hardware dataset. It is not a client engagement, and no real company, dataset, or proprietary information is involved. The goal was to practice enterprise-style, multi-department BI development end-to-end — from data modeling through DAX to performance tuning.
 
 ---
 
 ## 📌 Project Overview
 
-**Scenario (Course Case Study):** AtliQ Hardware is a fictional global electronics manufacturer, used by Codebasics as a teaching scenario to simulate a company operating through retail, distribution, and e-commerce channels, where Sales, Finance, Marketing, Supply Chain, and Executive teams historically relied on fragmented Excel-based reporting.
+**Scenario:** AtliQ Hardware is a fictional global electronics manufacturer operating through retail, distribution, and e-commerce channels, where Sales, Finance, Marketing, Supply Chain, and Executive teams historically relied on fragmented Excel-based reporting.
 
 **What I Built:** A unified Power BI dashboard spanning **6 departments** (Sales, Finance, Supply Chain, Executive, Marketing, Products), modeled on data integrated from **2 source types** (MySQL-style database + Excel/CSV files) with **1M+ records**, designed to give each department real-time visibility into sales trends, profitability, forecast accuracy, and market performance.
 
 **Project Highlights:**
-- 📈 Practiced translating scattered departmental reporting into a single connected data model
-- 🧮 Built a full P&L waterfall (Gross Sales → Net Profit) to practice financial reporting logic in DAX
+- 📈 Translated scattered departmental reporting into a single connected data model
+- 🧮 Built a full P&L waterfall (Gross Sales → Net Profit) to model financial reporting logic in DAX
 - 🔍 Applied DAX Studio to review query plans and tidy up the model (column cardinality, data types, redundant columns) as a performance-tuning exercise
 - 🎯 Designed department-specific views so each audience (Sales, Finance, Supply Chain, Marketing, Executive) sees the metrics relevant to them
 
@@ -34,12 +34,12 @@
 
 | Department | Key Questions Answered | Why It Matters |
 |------------|------------------------|--------|
-| **Sales** | Which customers/regions drive profitability? How do actual sales compare to targets? | Practice identifying top performers and at-risk accounts |
-| **Finance** | What is the full P&L flow from gross sales to net profit? Where are margin leaks? | Practice tracking profitability across products, customers, and time periods |
-| **Supply Chain** | How accurate are forecasts? Which categories have inventory risk? | Practice reducing stockout/excess-inventory style risk analysis |
-| **Marketing** | Which product categories generate highest margins? How do segments compare? | Practice optimizing product mix analysis |
-| **Executive** | What is company-wide market share? Which divisions/products are strategic priorities? | Practice building C-suite-style visibility into business health |
-| **Products** | How does each product perform on profitability and growth vs. targets? | Practice identifying underperformers for improvement or discontinuation |
+| **Sales** | Which customers/regions drive profitability? How do actual sales compare to targets? | Identify top performers and at-risk accounts |
+| **Finance** | What is the full P&L flow from gross sales to net profit? Where are margin leaks? | Track profitability across products, customers, and time periods |
+| **Supply Chain** | How accurate are forecasts? Which categories have inventory risk? | Reduce stockout/excess-inventory style risk |
+| **Marketing** | Which product categories generate highest margins? How do segments compare? | Optimize product mix analysis |
+| **Executive** | What is company-wide market share? Which divisions/products are strategic priorities? | Build C-suite-style visibility into business health |
+| **Products** | How does each product perform on profitability and growth vs. targets? | Identify underperformers for improvement or discontinuation |
 
 ---
 
@@ -206,7 +206,6 @@ business-insights-360/
 
 ## 📚 References & Acknowledgments
 
-- **Course Foundation:** Codebasics Power BI Course (this project follows their AtliQ Hardware "Business Insights 360" case study, built independently as a personal learning project)
 - **Data Source:** Fictional AtliQ Hardware scenario — no real company data involved
 - **Architecture:** Star schema design following Kimball methodology
 
