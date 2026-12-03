@@ -20,7 +20,7 @@
 
 **Scenario:** AtliQ Hardware is a fictional global electronics manufacturer operating through retail, distribution, and e-commerce channels, where Sales, Finance, Marketing, Supply Chain, and Executive teams historically relied on fragmented Excel-based reporting.
 
-**What I Built:** A unified Power BI dashboard spanning **6 departments** (Sales, Finance, Supply Chain, Executive, Marketing, Products), modeled on data integrated from **2 source types** (MySQL-style database + Excel/CSV files) with **1M+ records**, designed to give each department real-time visibility into sales trends, profitability, forecast accuracy, and market performance.
+**What I Built:** A unified Power BI dashboard spanning **6 departments** (Sales, Finance, Supply Chain, Executive, Marketing, Products), modeled on data integrated from **2 source types** (MySQL database + Excel/CSV files) with **1M+ records**, designed to give each department real-time visibility into sales trends, profitability, forecast accuracy, and market performance.
 
 **Project Highlights:**
 - 📈 Translated scattered departmental reporting into a single connected data model
@@ -97,7 +97,7 @@ Net Invoice Sales
 ## ⚙️ Technical Implementation Highlights
 
 ### Data Integration (2 Source Types → 1M+ Records)
-- **MySQL-style Database:** Sales transactions, forecasts, customer master, product master
+- **MySQL database:** Sales transactions, forecasts, customer master, product master
 - **Excel/CSV Files:** Operational costs, targets, market share benchmarks, reference data
 - **Power Query (M):** Extracted, cleaned, and transformed data from both sources with consistency checks
 
