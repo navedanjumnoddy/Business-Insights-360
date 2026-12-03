@@ -151,7 +151,7 @@ https://github.com/user-attachments/assets/389995a8-cc0e-48f3-8697-9196883a09e5
 | **Power BI Desktop** | Report authoring & data modeling | 6-department dashboard, custom visuals, bookmarks |
 | **Power Query (M)** | ETL & data transformation | 2-source integration, 1M+ record processing |
 | **DAX** | Advanced calculations & KPIs | Financial measures, forecast logic, period comparisons |
-| **SQL** | Data extraction & validation | MySQL-style queries for sales/forecast/master data |
+| **SQL** | Data extraction & validation | MySQL queries for sales/forecast/master data |
 | **DAX Studio** | Performance optimization practice | Query plan review, model tidy-up |
 | **Excel** | Reference & master data | Targets, operational costs, market benchmarks |
 
